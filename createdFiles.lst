@@ -1,0 +1,16 @@
+model\ForecastDayView.class
+scene\ForecastSceneBuilder.class
+MyWeatherAPI.class
+adapter\WeatherDataSource.class
+weather\Period.class
+scene\TodaySceneBuilder.class
+adapter\NwsWeatherAdapter.class
+weather\Elevation.class
+weather\Geometry.class
+weather\Properties.class
+scene\WeatherSceneTemplate.class
+weather\WeatherAPI.class
+JavaFX.class
+weather\ProbabilityOfPrecipitation.class
+weather\Root.class
+model\WeatherSnapshot.class
